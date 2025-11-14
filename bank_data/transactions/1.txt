@@ -1,0 +1,3 @@
+Type: deposit   |Amount:200       |Time:2025/11/14 - 13:04:01
+Type: deposit   |Amount:150       |Time:2025/11/14 - 13:04:05
+Type: withdraw  |Amount:100       |Time:2025/11/14 - 13:04:11
